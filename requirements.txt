@@ -1,0 +1,67 @@
+# QUBITGUARD - Discord Bot Requirements
+# Python 3.11+ Required
+
+# Core Discord Bot
+discord.py>=2.3.2
+py-cord>=2.4.1
+
+# Database & Caching
+sqlalchemy>=2.0.20
+alembic>=1.11.1
+asyncpg>=0.28.0
+redis>=4.6.0
+aioredis>=2.0.1
+
+# Web Framework & API
+fastapi>=0.103.0
+uvicorn>=0.23.2
+pydantic>=2.3.0
+python-multipart>=0.0.6
+
+# Authentication & Security
+cryptography>=41.0.4
+pycryptodome>=3.18.0
+bcrypt>=4.0.1
+python-jose[cryptography]>=3.3.0
+
+# AI & Moderation
+openai>=0.28.0
+google-cloud-language>=2.11.1
+transformers>=4.33.2
+torch>=2.0.1
+sentence-transformers>=2.2.2
+
+# Music & Media
+youtube-dl>=2021.12.17
+yt-dlp>=2023.7.6
+spotipy>=2.23.0
+wavelink>=2.6.0
+lavalink>=4.0.0
+
+# Image Processing
+Pillow>=10.0.0
+opencv-python>=4.8.0.76
+
+# Utilities
+aiohttp>=3.8.5
+asyncio>=3.4.3
+python-dotenv>=1.0.0
+pytz>=2023.3
+colorama>=0.4.6
+psutil>=5.9.5
+requests>=2.31.0
+
+# Development & Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.1
+black>=23.7.0
+flake8>=6.0.0
+mypy>=1.5.1
+
+# Monitoring & Logging
+prometheus-client>=0.17.1
+structlog>=23.1.0
+
+# Quantum Cryptography (Custom Implementation)
+qiskit>=0.44.0
+numpy>=1.24.3
